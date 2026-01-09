@@ -1,0 +1,27 @@
+{
+  "name": "net-value-ledger-frontend",
+  "version": "2.0.0",
+  "description": "净值产品台账管理系统 v2.0 前端",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@element-plus/icons-vue": "^2.3.1",
+    "axios": "^1.6.5",
+    "echarts": "^5.4.3",
+    "element-plus": "^2.5.2",
+    "html2canvas": "^1.4.1",
+    "jspdf": "^3.0.4",
+    "pinia": "^2.1.7",
+    "vue": "^3.4.15",
+    "vue-router": "^4.2.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.3",
+    "sass": "^1.70.0",
+    "vite": "^5.0.11"
+  }
+}
